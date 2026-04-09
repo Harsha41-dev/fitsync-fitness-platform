@@ -1,0 +1,56 @@
+:root {
+  --primary-color: #e50914;
+  --accent-color: #ff3d47;
+  --background-color: #121212;
+  --surface-color: #181818;
+  --surface-elevated-color: #1f1f1f;
+  --light-text-color: #f5f5f5;
+  --muted-text-color: rgba(255, 255, 255, 0.68);
+  --danger-color: #ff6b6b;
+  --success-color: #51cf66;
+
+  /* New Dashboard Variables */
+  --bg-secondary: var(--surface-color);
+  --bg-tertiary: var(--surface-elevated-color);
+  --text-primary: var(--light-text-color);
+  --text-secondary: var(--muted-text-color);
+  --border-color: rgba(255, 255, 255, 0.1);
+  --radius-lg: 16px;
+  --radius-md: 8px;
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+
+  /* Admin Accent Gradients */
+  --admin-accent-blue: linear-gradient(135deg, #4dabf7, #228be6);
+  --admin-accent-green: linear-gradient(135deg, #51cf66, #2f9e44);
+  --admin-accent-purple: linear-gradient(135deg, #845ef7, #7048e8);
+  --admin-accent-orange: linear-gradient(135deg, #ffa94d, #fd7e14);
+  --admin-accent-pink: linear-gradient(135deg, #f783ac, #e64980);
+  --admin-accent-cyan: linear-gradient(135deg, #22b8cf, #1098ad);
+  --admin-accent-red: linear-gradient(135deg, #ff6b6b, #e50914);
+
+  /* Admin Glow */
+  --admin-glow-blue: rgba(77, 171, 247, 0.15);
+  --admin-glow-green: rgba(81, 207, 102, 0.15);
+  --admin-glow-purple: rgba(132, 94, 247, 0.15);
+  --admin-glow-orange: rgba(255, 169, 77, 0.15);
+
+  /* Section styling */
+  --section-border-gradient: linear-gradient(90deg, #845ef7, #4dabf7, #51cf66);
+  --section-shadow: 0 2px 8px rgba(0, 0, 0, 0.3), 0 8px 32px rgba(0, 0, 0, 0.15);
+  --section-shadow-hover: 0 4px 16px rgba(0, 0, 0, 0.4), 0 12px 48px rgba(0, 0, 0, 0.2);
+}
+
+body {
+  background: var(--background-color);
+  color: var(--light-text-color);
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+a {
+  color: var(--light-text-color);
+}
+
+button {
+  font-family: inherit;
+}

@@ -1,0 +1,30 @@
+.app-footer {
+  align-items: center;
+  background: var(--surface-color);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--muted-text-color);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 2rem 1rem;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+.app-footer__links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.app-footer__links a {
+  color: var(--muted-text-color);
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  pointer-events: auto;
+}
+
+.app-footer__links a:hover {
+  color: var(--light-text-color);
+}
